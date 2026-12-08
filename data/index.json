@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-08T06:34:17.462Z",
+  "updatedAt": "2026-12-08T21:16:54.134Z",
   "editions": [
+    {
+      "id": "2026-12-09-am",
+      "date": "2026-12-09",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-08T21:16:54.134Z",
+      "leadSummary": "本期为您精选 15 条大模型与计算机视觉前沿动态，涵盖 OpenAI 与 Google 最新工具动态、高价值开源项目、前沿论文以及高效开发实战技巧。",
+      "itemCount": 15,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 3,
+        "papers": 3,
+        "opensource": 7,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-08-pm",
       "date": "2026-12-08",
