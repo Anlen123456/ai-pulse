@@ -1,0 +1,26 @@
+{
+  "dealKeywords": [
+    "free", "free tier", "free credits", "credit", "credits", "trial",
+    "promo", "discount", "coupon", "student", "beta", "waitlist",
+    "giveaway", "open weights", "unlimited", "zero cost", "promo code",
+    "免费", "白嫖", "羊毛", "额度", "内测", "限时", "优惠", "开源平替"
+  ],
+  "paperKeywords": [
+    "benchmark", "sota", "diffusion", "multimodal", "vision-language",
+    "vlm", "3d", "video generation", "reasoning", "world model", "rlvr",
+    "transformer", "attention", "agentic", "segmentation", "detection",
+    "arxiv", "paper", "preprint"
+  ],
+  "toolKeywords": [
+    "release", "launch", "introducing", "announcing", "update", "v2", "v3",
+    "model", "api", "sdk", "ide", "cursor", "claude", "gemini", "gpt", "mcp"
+  ],
+  "tipKeywords": [
+    "how i", "workflow", "guide", "tutorial", "prompt", "tips", "trick",
+    "lessons", "best practices", "architecture", "benchmarking"
+  ],
+  "excludeKeywords": [
+    "hiring", "job opening", "we are hiring", "crypto", "nft", "airdrop token",
+    "web3 presale", "meme coin"
+  ]
+}

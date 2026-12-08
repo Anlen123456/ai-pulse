@@ -1,0 +1,35 @@
+{
+  "name": "ai-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated twice-daily AI news, freebies/deals, and frontier LLM/CV papers digest pushed to Gmail and GitHub Pages.",
+  "scripts": {
+    "digest": "tsx src/index.ts",
+    "digest:dry": "tsx src/index.ts --dry-run",
+    "sync:web-data": "tsx src/scripts/syncWebData.ts",
+    "web:dev": "npm run sync:web-data && vite --config web/vite.config.ts",
+    "web:build": "npm run sync:web-data && vite build --config web/vite.config.ts",
+    "web:preview": "vite preview --config web/vite.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.3",
+    "nodemailer": "^6.10.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/nodemailer": "^6.4.17",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

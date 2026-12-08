@@ -1,0 +1,95 @@
+name: AI Pulse Digest & Pages Deploy
+
+on:
+  schedule:
+    # 北京时间 08:00 (UTC 00:00) 早报
+    - cron: '0 0 * * *'
+    # 北京时间 17:00 (UTC 09:00) 晚报
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Edition slot (am / pm, leave empty for auto)'
+        required: false
+        default: ''
+      skip_email:
+        description: 'Skip sending Gmail (only update website)'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'ai-pulse-pages'
+  cancel-in-progress: false
+
+jobs:
+  digest-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run AI Pulse digest
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gemini-3.6-flash' }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.slot }}" ]; then
+            ARGS="$ARGS --slot=${{ inputs.slot }}"
+          fi
+          if [ "${{ inputs.skip_email }}" = "true" ]; then
+            ARGS="$ARGS --skip-email"
+          fi
+          npx tsx src/index.ts $ARGS
+
+      - name: Commit updated archive data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ web/public/feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update AI Pulse digest archive [skip ci]"
+            git push
+          else
+            echo "No archive changes to commit."
+          fi
+
+      - name: Build archive website
+        run: npm run web:build
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

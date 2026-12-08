@@ -1,0 +1,89 @@
+{
+  "rss": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "hintCategory": "tools",
+      "weight": 1.3
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "hintCategory": "tools",
+      "weight": 1.4
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "hintCategory": "tools",
+      "weight": 1.3
+    },
+    {
+      "name": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/atom/everything/",
+      "hintCategory": "tips",
+      "weight": 1.25
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "hintCategory": "papers",
+      "weight": 1.2
+    },
+    {
+      "name": "Dev.to AI",
+      "url": "https://dev.to/feed/tag/ai",
+      "hintCategory": "tips",
+      "weight": 1.05
+    },
+    {
+      "name": "Lobsters AI",
+      "url": "https://lobste.rs/t/ai.rss",
+      "hintCategory": "tools",
+      "weight": 1.15
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/feed",
+      "hintCategory": "tools",
+      "weight": 1.1
+    }
+  ],
+  "hackerNews": {
+    "enabled": true,
+    "queries": [
+      "AI OR LLM OR Claude OR GPT OR Gemini OR Agent OR MCP",
+      "free AI OR credits OR open source model OR computer vision"
+    ],
+    "minPoints": 25,
+    "limitPerQuery": 20
+  },
+  "github": {
+    "enabled": true,
+    "queries": [
+      "topic:llm created:>={DATE_14D}",
+      "topic:ai-agent created:>={DATE_14D}",
+      "topic:computer-vision created:>={DATE_14D}"
+    ],
+    "minStars": 25,
+    "limitPerQuery": 10
+  },
+  "reddit": {
+    "enabled": false,
+    "subreddits": [
+      { "name": "LocalLLaMA", "hintCategory": "opensource", "weight": 1.3 },
+      { "name": "MachineLearning", "hintCategory": "papers", "weight": 1.2 },
+      { "name": "computervision", "hintCategory": "papers", "weight": 1.25 },
+      { "name": "ClaudeAI", "hintCategory": "tools", "weight": 1.15 },
+      { "name": "OpenAI", "hintCategory": "tools", "weight": 1.15 },
+      { "name": "artificial", "hintCategory": "deals", "weight": 1.1 }
+    ],
+    "limitPerSubreddit": 12
+  },
+  "papers": {
+    "huggingfaceDaily": true,
+    "huggingfaceLimit": 15,
+    "arxivCategories": ["cs.CV", "cs.CL", "cs.LG"],
+    "arxivLimitPerCategory": 8
+  }
+}
