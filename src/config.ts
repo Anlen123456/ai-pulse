@@ -122,7 +122,7 @@ export function getRuntimeConfig(rootDir = process.cwd()): RuntimeConfig {
       'https://generativelanguage.googleapis.com/v1beta/openai'
     ).replace(/\/+$/, ''),
     llmApiKey: process.env.LLM_API_KEY?.trim() || process.env.GEMINI_API_KEY?.trim() || '',
-    llmModel: process.env.LLM_MODEL?.trim() || 'gemini-3.6-flash',
+    llmModel: process.env.LLM_MODEL?.trim() || 'gemini-3.5-flash-lite',
     siteUrl: (process.env.SITE_URL?.trim() || 'https://example.github.io/ai-pulse').replace(/\/+$/, ''),
     siteTitle: process.env.SITE_TITLE?.trim() || 'AI Pulse · 每日 AI 情报与羊毛站',
     githubToken: process.env.GITHUB_TOKEN?.trim() || '',

@@ -314,13 +314,12 @@ export async function summarizeItems(
       ? [
           ...new Set([
             runtime.llmModel,
+            'gemini-3.5-flash-lite',
             'gemini-3.6-flash',
             'gemini-3.5-flash',
+            'gemma-4-31b-it',
             'gemini-flash-latest',
             'gemini-3.7-flash',
-            'gemini-3.8-flash',
-            'gemini-3.5-flash-lite',
-            'gemma-4-31b-it',
           ]),
         ]
       : [runtime.llmModel];
@@ -371,14 +370,16 @@ export async function summarizeItems(
 
         const errText = await res.text();
         lastError = `[${modelName}] LLM HTTP ${res.status}: ${errText.slice(0, 180)}`;
+        console.warn(`[Summarize] ${modelName} 返回 HTTP ${res.status}`);
         if (res.status === 404) {
           break;
         }
-        if ((res.status === 429 || res.status === 503) && attempt < 2) {
+        if (res.status === 503 && attempt < 2) {
           await new Promise((r) => setTimeout(r, 1500));
           continue;
         }
-        if (res.status === 503) {
+        if (res.status === 429 || res.status === 503) {
+          // Quota/rate-limit or temporary overload: move on to next fallback model
           break;
         }
         throw new Error(lastError);
