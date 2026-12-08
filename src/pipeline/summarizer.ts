@@ -173,7 +173,8 @@ export function parseLlmDigestResponse(
 export function fallbackSummarize(
   candidates: RawItem[],
   keywords: KeywordsConfig,
-  maxItems = 20
+  maxItems = 20,
+  fallbackReason = '未配置 LLM_API_KEY'
 ): { leadSummary: string; items: DigestItem[] } {
   const sorted = [...candidates].sort((a, b) => scoreCandidate(b, keywords) - scoreCandidate(a, keywords));
 
@@ -230,7 +231,7 @@ export function fallbackSummarize(
     const cleanSnippet = (src.snippet || '').slice(0, 200);
     const chineseSummary = hasCjk
       ? cleanSnippet
-      : `【中文摘要需配置 LLM_API_KEY】来源 ${src.source}，原文摘要：${cleanSnippet || '点击阅读原文查看详情。'}`;
+      : `【${fallbackReason}】来源 ${src.source}，原文摘要：${cleanSnippet || '点击阅读原文查看详情。'}`;
 
     return {
       id: src.id,
@@ -271,7 +272,7 @@ export async function summarizeItems(
 
   if (!runtime.llmApiKey) {
     return {
-      ...fallbackSummarize(candidates, keywords, maxItems),
+      ...fallbackSummarize(candidates, keywords, maxItems, '未配置 LLM_API_KEY'),
       usedLlm: false,
       warning: '未检测到 LLM_API_KEY，已自动使用本地规则精选模式。',
     };
@@ -397,7 +398,7 @@ export async function summarizeItems(
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : String(err);
     return {
-      ...fallbackSummarize(candidates, keywords, maxItems),
+      ...fallbackSummarize(candidates, keywords, maxItems, '大模型接口临时异常'),
       usedLlm: false,
       warning: `LLM 调用失败（${msg}），已自动降级为本地规则精选模式。`,
     };

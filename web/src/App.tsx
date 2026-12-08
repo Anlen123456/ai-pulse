@@ -321,6 +321,10 @@ export default function App() {
                 ? '💡 核心 Idea'
                 : '📌 看点';
 
+            const cleanedNote = item.actionNote
+              ? item.actionNote.replace(/^(核心\s*Idea|羊毛提示|看点)[：:\s]+/i, '').trim()
+              : '';
+
             return (
               <article key={item.id} className={`card ${isRead ? 'card-read' : ''}`}>
                 <div>
@@ -338,10 +342,10 @@ export default function App() {
                     </a>
                   </h2>
                   <p className="card-summary">{item.summary}</p>
-                  {item.actionNote && (
+                  {cleanedNote && (
                     <div className="card-note" style={{ borderLeftColor: meta.accent }}>
                       <strong>{noteLabel}：</strong>
-                      {item.actionNote}
+                      {cleanedNote}
                     </div>
                   )}
                 </div>

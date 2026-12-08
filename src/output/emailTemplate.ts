@@ -24,9 +24,13 @@ function renderItemCard(item: DigestItem): string {
     ? `<span style="display:inline-block;background:#fff1f2;color:#e11d48;border:1px solid #fecdd3;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:6px;">限时高优</span>`
     : '';
 
-  const actionBlock = item.actionNote
+  const cleanedNote = item.actionNote
+    ? item.actionNote.replace(/^(核心\s*Idea|羊毛提示|实操看点)[：:\s]+/i, '').trim()
+    : '';
+
+  const actionBlock = cleanedNote
     ? `<div style="margin-top:8px;padding:8px 10px;background:#f8fafc;border-left:3px solid ${meta.accent};border-radius:4px;font-size:13px;line-height:1.5;color:#334155;"><strong>${noteLabel}：</strong>${escapeHtml(
-        item.actionNote
+        cleanedNote
       )}</div>`
     : '';
 
