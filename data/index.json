@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-08T03:55:44.715Z",
+  "updatedAt": "2026-12-08T06:34:17.462Z",
   "editions": [
+    {
+      "id": "2026-12-08-pm",
+      "date": "2026-12-08",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-08T06:34:17.462Z",
+      "leadSummary": "本期 AI 技术情报精选涵盖了多模态大模型前沿研究、开源 Agent 创新工具、Blender/Figma 等领域的 AI 增强开源项目以及实战工作流技巧，助你紧跟人工智能前沿趋势。",
+      "itemCount": 17,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 2,
+        "papers": 8,
+        "opensource": 6,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-08-am",
       "date": "2026-12-08",
