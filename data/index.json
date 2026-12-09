@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-09T09:48:13.893Z",
+  "updatedAt": "2026-12-09T23:59:53.255Z",
   "editions": [
+    {
+      "id": "2026-12-10-am",
+      "date": "2026-12-10",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-09T23:59:53.255Z",
+      "leadSummary": "本期精选 AI 前沿动态涵盖：限时免费额度与福利、大模型及智能体创新工具发布、计算机视觉与强化学习顶会论文，以及 GitHub 热门开源项目和实战技巧，助力开发者高效玩转 AI 技术。",
+      "itemCount": 18,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 2,
+        "tools": 2,
+        "papers": 6,
+        "opensource": 6,
+        "tips": 2
+      }
+    },
     {
       "id": "2026-12-09-pm",
       "date": "2026-12-09",
