@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-08T21:16:54.134Z",
+  "updatedAt": "2026-12-09T09:48:13.893Z",
   "editions": [
+    {
+      "id": "2026-12-09-pm",
+      "date": "2026-12-09",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-09T09:48:13.893Z",
+      "leadSummary": "本期精选：Google 发布 8K 图像大模型 Nano Banana 3；OpenAI 揭秘 Codex 漏洞防范实战；此外涵盖纯前端视觉检测、像素级 DiT 抠图与多项 Agent 实用开源工具。",
+      "itemCount": 16,
+      "hotDealCount": 2,
+      "byCategory": {
+        "deals": 2,
+        "tools": 4,
+        "papers": 4,
+        "opensource": 4,
+        "tips": 2
+      }
+    },
     {
       "id": "2026-12-09-am",
       "date": "2026-12-09",
