@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-09T23:59:53.255Z",
+  "updatedAt": "2026-12-10T13:06:03.281Z",
   "editions": [
+    {
+      "id": "2026-12-10-pm",
+      "date": "2026-12-10",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-10T13:06:03.281Z",
+      "leadSummary": "本期精选 AI 前沿涵盖大模型长期记忆与稀疏注意力机制优化论文、具身智能机器人控制开源项目、以及大模型辅助架构设计的最新工具资讯，助您紧跟技术与开源风向。",
+      "itemCount": 18,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 2,
+        "papers": 9,
+        "opensource": 7,
+        "tips": 0
+      }
+    },
     {
       "id": "2026-12-10-am",
       "date": "2026-12-10",

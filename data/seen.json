@@ -419,6 +419,96 @@
       "url": "https://dev.to/alifar/google-brings-nano-banana-3-and-a-redesigned-image-workflow-to-gemini-3llb",
       "titleNorm": "google brings nano banana 3 and a redesigned image workflow to gemini",
       "seenAt": "2026-12-09T23:59:53.258Z"
+    },
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "titleNorm": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "titleNorm": "how mazda and openai are rethinking automotive design with astra",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.05870",
+      "titleNorm": "the erasure index your model still remembers what it unlearned",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15336",
+      "titleNorm": "rethinking calibration for vision language model weight pruning source selection stream design and module specific sensitivity",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.10052",
+      "titleNorm": "training at long context via an adaptive size refreshable memory",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15491v1",
+      "titleNorm": "let s fail step by step better contrastive distillation with reliable worse teachers",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15485v1",
+      "titleNorm": "diff3r distractor free feed forward 3d reconstruction via cross view feature completion",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11425",
+      "titleNorm": "code2livedeck agentic generation of dynamic presentations",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15482v1",
+      "titleNorm": "learning to reason over long horizon personal visual data",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15470v1",
+      "titleNorm": "phycoder physical coding model via efficient reinforcement learning for generalizable and native robot use",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough",
+      "titleNorm": "abhinavsaini1 grand tour codebase walkthrough 163",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+      "titleNorm": "thebodytheory01 commits final round ai desktop 164",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/superj0107/dsh-pojia",
+      "titleNorm": "superj0107 dsh pojia 244",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/InSync-robotics/InSync",
+      "titleNorm": "insync robotics insync 84",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/Skywalker-yqz/CodingDINO",
+      "titleNorm": "skywalker yqz codingdino 79",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/nmjfry/active-vision-transformers",
+      "titleNorm": "nmjfry active vision transformers 145",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://github.com/riCk97306/handwriting-font-pdf",
+      "titleNorm": "rick97306 handwriting font pdf 60",
+      "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.09588",
+      "titleNorm": "mflashkv llm model and storage infrastructure co design for high performance sparse attention serving",
+      "seenAt": "2026-12-10T13:06:03.283Z"
     }
   ]
 }
