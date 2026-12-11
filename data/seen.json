@@ -584,6 +584,96 @@
       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
       "titleNorm": "quoting claude model 4",
       "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/color-speech",
+      "titleNorm": "accelerating color s beta development with open models",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "titleNorm": "claude duet",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/altertable",
+      "titleNorm": "altertable ai",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/behavly-2",
+      "titleNorm": "behavly",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "titleNorm": "swarms solos messageboards and artifactory when does it help to let a swarm talk",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16851",
+      "titleNorm": "planopolis from a single layout to a realistic 3d urban world",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15230",
+      "titleNorm": "rethinking search agents beyond weights harness evolution via recursive self improvement",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17336",
+      "titleNorm": "agentic video motion editing with point tracks",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16694",
+      "titleNorm": "edit what matters context aware sparse inference for visual editing",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17132",
+      "titleNorm": "real time vlas with world model foresight",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "titleNorm": "jonnyhlkw muse xkit 174",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://github.com/BesideBird/Anilist_monitor_resp",
+      "titleNorm": "besidebird anilist monitor resp 57",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "titleNorm": "unpatched critical vulnerabilities in orjson",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "titleNorm": "sqlite utils 4 3",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://dev.to/magicbyname/how-we-make-a-personalized-santa-video-without-a-childs-photo-privacy-by-design-2bko",
+      "titleNorm": "how we make a personalized santa video without a child s photo privacy by design",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13730",
+      "titleNorm": "ktransformers finetune beyond offload with layout aware and schedule optimized heterogeneous moe fine tuning",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15277",
+      "titleNorm": "steer s1 scaling world action models via steerability pretraining",
+      "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "titleNorm": "mi mmsearch multi image vision centric benchmark for multimodal agentic search",
+      "seenAt": "2026-12-11T13:49:46.743Z"
     }
   ]
 }
