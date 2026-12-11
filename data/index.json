@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-10T13:06:03.281Z",
+  "updatedAt": "2026-12-11T02:30:52.891Z",
   "editions": [
+    {
+      "id": "2026-12-11-am",
+      "date": "2026-12-11",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-11T02:30:52.891Z",
+      "leadSummary": "精选 15 条近期前沿 AI 动态，涵盖大模型学术论文、开源热门项目、羊毛福利及开发实战技巧，助力开发者高效掌握 AI 最新趋势。",
+      "itemCount": 15,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 3,
+        "papers": 5,
+        "opensource": 4,
+        "tips": 2
+      }
+    },
     {
       "id": "2026-12-10-pm",
       "date": "2026-12-10",

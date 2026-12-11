@@ -509,6 +509,81 @@
       "url": "https://huggingface.co/papers/2612.09588",
       "titleNorm": "mflashkv llm model and storage infrastructure co design for high performance sparse attention serving",
       "seenAt": "2026-12-10T13:06:03.283Z"
+    },
+    {
+      "url": "https://dev.to/rankedbytask/make-a-holiday-video-card-with-ai-for-under-5-what-each-generator-really-costs-dec-2026-35og",
+      "titleNorm": "make a holiday video card with ai for under 5 what each generator really costs dec 2026",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "titleNorm": "new updates to synthid detector",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "titleNorm": "playground is expanding to more countries and languages around the world",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "titleNorm": "search live adds new visual responses for your voice conversations",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11711",
+      "titleNorm": "action decision models for computer use",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.14961",
+      "titleNorm": "anomcraft a data pipeline and benchmark for mask free reference guided anomaly generation",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15016",
+      "titleNorm": "multi lora training synchronization is all devices don t need",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13385",
+      "titleNorm": "scaling looped language models regularization and efficiency in depth",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.08438",
+      "titleNorm": "geofix repairing sparse view 3dgs renders with multi view geometric diffusion",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "titleNorm": "51bodila all uncensored ai 1480",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://github.com/DanielSYN/SAFEAI",
+      "titleNorm": "danielsyn safeai 123",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://github.com/zjmdong/studypal",
+      "titleNorm": "zjmdong studypal 59",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://github.com/pddamq/ReelFlow",
+      "titleNorm": "pddamq reelflow 128",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "titleNorm": "sqlite utils migrations for repeatably applying schema changes to a sqlite database advent day 10",
+      "seenAt": "2026-12-11T02:30:52.894Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "titleNorm": "quoting claude model 4",
+      "seenAt": "2026-12-11T02:30:52.894Z"
     }
   ]
 }
