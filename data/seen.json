@@ -764,6 +764,96 @@
       "url": "https://huggingface.co/papers/2612.14114",
       "titleNorm": "preserving task principles in recursive self play",
       "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "titleNorm": "weaver",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/tickabee",
+      "titleNorm": "tickabee",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/sonura",
+      "titleNorm": "sonura 1 0",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/roma-2",
+      "titleNorm": "roma",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "titleNorm": "51bodila awesome chatgpt trading 625",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://github.com/Horace-Maxwell/factpack",
+      "titleNorm": "horace maxwell factpack 137",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.38678",
+      "titleNorm": "causal self forcing causal teachers beat bidirectional teachers in interactive video model distillation",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2609.38492",
+      "titleNorm": "machine checked computational group theory in lean 4 operational schreier sims stabilizer chains bsgs sifting and backtrack ordered partitions",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17321v1",
+      "titleNorm": "a reliable ai powered kaplan meier estimator",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17312v1",
+      "titleNorm": "learning without looking back spherical prototype routing and chebyshev adaptation for domain incremental learning",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16508",
+      "titleNorm": "flow model post training as representation distribution matching",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16118",
+      "titleNorm": "towards trustworthy change captioning a semantic guided framework for hallucination suppression in remote sensing images",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17346v1",
+      "titleNorm": "code as pixels language model programs for better image diffusion",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "titleNorm": "sophy physically plausible video generation via self distillation",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17335v1",
+      "titleNorm": "feed forward long sequence streaming 3d gaussian splatting with token memory retrieval",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://dev.to/aimodels-fyi/seoul-world-model-2-uses-geospatial-planning-and-visual-drafts-for-city-video-simulation-1ie",
+      "titleNorm": "seoul world model 2 uses geospatial planning and visual drafts for city video simulation",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://dev.to/aimodels-fyi/beers-adds-direct-rgb-image-generation-to-a-pretrained-vision-language-model-5cfc",
+      "titleNorm": "beers adds direct rgb image generation to a pretrained vision language model",
+      "seenAt": "2026-12-12T13:46:01.091Z"
+    },
+    {
+      "url": "https://dev.to/aimodels-fyi/aaaworld-shows-why-human-playtests-matter-for-evaluating-generated-games-32k6",
+      "titleNorm": "aaaworld shows why human playtests matter for evaluating generated games",
+      "seenAt": "2026-12-12T13:46:01.091Z"
     }
   ]
 }

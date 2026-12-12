@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-12T02:21:24.030Z",
+  "updatedAt": "2026-12-12T13:46:01.088Z",
   "editions": [
+    {
+      "id": "2026-12-12-pm",
+      "date": "2026-12-12",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-12T13:46:01.088Z",
+      "leadSummary": "本期精选汇聚了最新的 AI 生产力工具、GitHub 热门开源智能体项目以及前沿的视频生成与 CV 论文，助您紧跟大模型技术与实战落地的前沿趋势。",
+      "itemCount": 18,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 4,
+        "papers": 9,
+        "opensource": 2,
+        "tips": 3
+      }
+    },
     {
       "id": "2026-12-12-am",
       "date": "2026-12-12",
