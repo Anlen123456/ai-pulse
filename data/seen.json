@@ -674,6 +674,96 @@
       "url": "https://arxiv.org/abs/2612.17347v1",
       "titleNorm": "mi mmsearch multi image vision centric benchmark for multimodal agentic search",
       "seenAt": "2026-12-11T13:49:46.743Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "titleNorm": "introducing gpt 6 3 astra",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding",
+      "titleNorm": "why agentic coding feels more draining than manual coding",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.24372",
+      "titleNorm": "evolution strategies at scale llm fine tuning beyond reinforcement learning",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=awDqhZmY58A",
+      "titleNorm": "openevolve experiment a textbook algorithm outperformed llm generated solutions video",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "titleNorm": "frugl",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17284",
+      "titleNorm": "video and world models should understand the arrow of time but can secretly cheat with compression artifacts instead",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13194",
+      "titleNorm": "tokenbrush feed forward gaussian avatar stylization via token modulation",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17287v1",
+      "titleNorm": "atlas agentic asr tuning for research labor scaling",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.09231",
+      "titleNorm": "omnidimm bridging 1d 2d and 3d with any to any multimodal modeling",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16400",
+      "titleNorm": "b mem belief grounded procedural knowledge use for llm agents",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://github.com/BinCVER/nostos",
+      "titleNorm": "bincver nostos 58",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://dev.to/guiadeti/meu-inss-testa-ia-generativa-com-usuarios-beta-59lm",
+      "titleNorm": "meu inss testa ia generativa com usu rios beta",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://dev.to/thanawat_wonchai/amp-friihruueeplaa-khuumuueraakhaaaelawithiikhumkhaaaichcchaayemuueran-agent-hlaaytaw-3khf",
+      "titleNorm": "amp agent",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "titleNorm": "adding graphql support to datasette and assembling queries with datasette agent advent day 11",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.08451",
+      "titleNorm": "effimem efficient multimodal agent memory through joint fidelity and cache optimization",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15931",
+      "titleNorm": "how to train a frontier llm based asr model",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.07307",
+      "titleNorm": "goodcodebench evaluating repository level maintainability agents from real code reviews",
+      "seenAt": "2026-12-12T02:21:24.042Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.14114",
+      "titleNorm": "preserving task principles in recursive self play",
+      "seenAt": "2026-12-12T02:21:24.042Z"
     }
   ]
 }
