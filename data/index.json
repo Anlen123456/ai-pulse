@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-12T13:46:01.088Z",
+  "updatedAt": "2026-12-13T01:03:48.449Z",
   "editions": [
+    {
+      "id": "2026-12-13-am",
+      "date": "2026-12-13",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-13T01:03:48.449Z",
+      "leadSummary": "本期精选 AI 前沿动态，涵盖大模型推理优化、多模态前沿论文、开源高星工具及开发者实战技巧，助你紧跟 AI 技术演进。",
+      "itemCount": 18,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 2,
+        "papers": 6,
+        "opensource": 1,
+        "tips": 8
+      }
+    },
     {
       "id": "2026-12-12-pm",
       "date": "2026-12-12",
