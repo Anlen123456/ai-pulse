@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-13T11:46:08.740Z",
+  "updatedAt": "2026-12-14T00:44:21.395Z",
   "editions": [
+    {
+      "id": "2026-12-14-am",
+      "date": "2026-12-14",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-14T00:44:21.395Z",
+      "leadSummary": "精选 2026 年 12 月最新 AI 与前沿技术动态，涵盖 Google 医疗开源模型、Android 远程 MCP 工具、前沿论文研究及高效工作流技巧。",
+      "itemCount": 16,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 1,
+        "papers": 3,
+        "opensource": 2,
+        "tips": 10
+      }
+    },
     {
       "id": "2026-12-13-pm",
       "date": "2026-12-13",
