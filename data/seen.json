@@ -1269,6 +1269,96 @@
       "url": "https://dev.to/max_quimby/ai-broke-every-captcha-the-bot-war-is-over-1jl3",
       "titleNorm": "ai broke every captcha the bot war is over",
       "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "titleNorm": "ai use is accelerating so is the gap between companies",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "titleNorm": "the judgement bubble",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "titleNorm": "dynamic weird machine programming",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "titleNorm": "nvidia kumo labs tabular language prediction model brings tabular in context learning to llms",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "titleNorm": "a more helpful creative agent in google flow",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22942",
+      "titleNorm": "track action model repurposing a 3d point tracker as a generalizable manipulation policy",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22396",
+      "titleNorm": "hidream video advancing physical and causal intelligence from native generation to agentic programmable and interactive worlds",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18693",
+      "titleNorm": "livespace online spatial memory and real time reasoning for streaming spatial intelligence",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.17933",
+      "titleNorm": "mincpsd distillation of a black box model into a thinking model with minimal contrastive on policy self distillation",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21036",
+      "titleNorm": "dragstrip measuring gpu optimization by coding agents as pass rates approach saturation",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://github.com/taskdeskdev/taskdesk",
+      "titleNorm": "taskdeskdev taskdesk 158",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://github.com/PavelCirkvencic/prolaz-alpr",
+      "titleNorm": "pavelcirkvencic prolaz alpr 71",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://dev.to/furkangozukara/liveportrait-no-gpu-cloud-tutorial-runpod-massedcompute-free-kaggle-account-animate-images-1d3o",
+      "titleNorm": "liveportrait no gpu cloud tutorial runpod massedcompute free kaggle account animate images",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://dev.to/aitoolsteps/how-to-use-openai-skydive-for-beginners-control-your-mac-by-voice-5hl2",
+      "titleNorm": "how to use openai skydive for beginners control your mac by voice",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://dev.to/furkangozukara/become-master-of-ai-19c4",
+      "titleNorm": "become master of ai",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22925v1",
+      "titleNorm": "genmap scaling feed forward 3d reconstruction with video generative priors",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22924v1",
+      "titleNorm": "surround camera controllable 360 video generation from sparse views via persistent 3d conditioning",
+      "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20086",
+      "titleNorm": "highschoolbench is your multimodal llm smarter than a high schooler",
+      "seenAt": "2026-12-15T18:28:22.820Z"
     }
   ]
 }
