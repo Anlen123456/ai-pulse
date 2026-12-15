@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-14T12:36:15.863Z",
+  "updatedAt": "2026-12-15T06:28:50.310Z",
   "editions": [
+    {
+      "id": "2026-12-15-pm",
+      "date": "2026-12-15",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-15T06:28:50.310Z",
+      "leadSummary": "精选 15 条近期前沿 AI 与开源技术动态，涵盖多模态大模型前沿论文、高性价比开源 Agent 替代方案、以及重磅 AI 工具更新，助你紧跟大模型时代的技术脉搏。",
+      "itemCount": 15,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 1,
+        "papers": 10,
+        "opensource": 3,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-14-pm",
       "date": "2026-12-14",

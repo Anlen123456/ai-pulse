@@ -1194,6 +1194,81 @@
       "url": "https://huggingface.co/papers/2612.03355",
       "titleNorm": "latentcommbench benchmarking and diagnosing latent communication in multi agent llm systems",
       "seenAt": "2026-12-14T12:36:15.867Z"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "titleNorm": "meet skydive",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "titleNorm": "walidboulanouar freefall 207",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://github.com/corpdock-ai/corpdock",
+      "titleNorm": "corpdock ai corpdock 161",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://github.com/crispens/fanqiecli",
+      "titleNorm": "crispens fanqiecli 271",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.19433",
+      "titleNorm": "openocrv2 technical report towards the 2 0 era of open source general ocr systems",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20313",
+      "titleNorm": "nextron next generation training engine for frontier models",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20156",
+      "titleNorm": "irodori tts v5 technical report",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16507",
+      "titleNorm": "cheap to adapt easy to attack shared adversarial vulnerabilities across typed decision models",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.06439",
+      "titleNorm": "flux learns to write",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22025v1",
+      "titleNorm": "nanbeige4 3 3b effective on policy distillation for strong compact agents",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21487",
+      "titleNorm": "thanks for failing better test time search from wrong attempts",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20721",
+      "titleNorm": "biseek repurposing generative video language models for fine grained perception",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18192",
+      "titleNorm": "cogrow agentic co evolution for mastering long horizon tasks",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20174",
+      "titleNorm": "mtvedit bench benchmarking editability and audio visual quality in multi turn video editing",
+      "seenAt": "2026-12-15T06:28:50.315Z"
+    },
+    {
+      "url": "https://dev.to/max_quimby/ai-broke-every-captcha-the-bot-war-is-over-1jl3",
+      "titleNorm": "ai broke every captcha the bot war is over",
+      "seenAt": "2026-12-15T06:28:50.315Z"
     }
   ]
 }
