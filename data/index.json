@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T04:15:29.986Z",
+  "updatedAt": "2026-12-16T11:04:26.285Z",
   "editions": [
+    {
+      "id": "2026-12-16-pm",
+      "date": "2026-12-16",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-16T11:04:26.285Z",
+      "leadSummary": "本期共收录 18 条精选 AI 资讯，包含 1 条潜在羊毛/福利线索与 9 篇大模型/计算机视觉前沿论文（规则精选模式）。",
+      "itemCount": 18,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 5,
+        "papers": 9,
+        "opensource": 0,
+        "tips": 3
+      }
+    },
     {
       "id": "2026-12-16-am",
       "date": "2026-12-16",
