@@ -1519,6 +1519,96 @@
       "url": "https://arxiv.org/abs/2612.25052v1",
       "titleNorm": "digital personas human biases measuring math related gender biases and anxiety in llms",
       "seenAt": "2026-12-16T11:04:26.290Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "titleNorm": "advancing frontier cyber defense with gemini titanium",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "titleNorm": "hugging face memo series",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "titleNorm": "how brex is testing daybreak to speed up security reviews",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/sunflower-3",
+      "titleNorm": "sunflower",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/gleap",
+      "titleNorm": "gleap 2",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.24625",
+      "titleNorm": "certmem towards reliable long term memory for llm agents via certain answers",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.25075",
+      "titleNorm": "theta a foundation model of neural networks",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.12963",
+      "titleNorm": "wildtrack3d metric 3d tracking in the wild",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20089",
+      "titleNorm": "visual reasoning in foundation models a unified decision theoretic framework empirical analysis and research roadmap",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.24280",
+      "titleNorm": "more agents more echo why llm multi agent systems overlook what only one agent knows",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://dev.to/luv_kanodia_b0b9b54a1bc18/promptperfect-shut-down-and-aiprm-wants-20mo-here-is-what-actually-works-free-4chd",
+      "titleNorm": "promptperfect shut down and aiprm wants 20 mo here is what actually works free",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://dev.to/edo911/secure-agentic-checkout-authorization-consent-idempotency-and-transaction-evidence-31k3",
+      "titleNorm": "secure agentic checkout authorization consent idempotency and transaction evidence",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://dev.to/mohamed_bal/relay-or-counterweight-what-attention-head-ablation-actually-measures-5hfe",
+      "titleNorm": "relay or counterweight what attention head ablation actually measures",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.15111",
+      "titleNorm": "agx cave a physics based learning framework for autonomous heavy machinery and mobile robots",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21921",
+      "titleNorm": "fish audio automatic turn detection technical report",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.12715",
+      "titleNorm": "state aware adaptive task synthesis for goal oriented multimodal planning",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20218",
+      "titleNorm": "egoshift bounding the action only shortcut in egocentric spatial updating for vision language models",
+      "seenAt": "2026-12-16T19:23:56.997Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25133v1",
+      "titleNorm": "training for track field a benchmark of machine learning based track finders in high luminosity lhc conditions",
+      "seenAt": "2026-12-16T19:23:56.997Z"
     }
   ]
 }
