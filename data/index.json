@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15T18:28:22.815Z",
+  "updatedAt": "2026-12-16T04:15:29.986Z",
   "editions": [
     {
       "id": "2026-12-16-am",
       "date": "2026-12-16",
       "slot": "am",
       "slotLabel": "早报",
-      "generatedAt": "2026-12-15T18:28:22.815Z",
-      "leadSummary": "本期共收录 18 条精选 AI 资讯，包含 0 条潜在羊毛/福利线索与 8 篇大模型/计算机视觉前沿论文（规则精选模式）。",
-      "itemCount": 18,
+      "generatedAt": "2026-12-16T04:15:29.986Z",
+      "leadSummary": "本期精选 AI 前沿论文、开源项目与实战技巧，涵盖大模型长文本架构优化、全双工视听对话基准、本地桌面控制开源替代及沙箱执行环境新进展。",
+      "itemCount": 14,
       "hotDealCount": 0,
       "byCategory": {
         "deals": 0,
-        "tools": 5,
-        "papers": 8,
-        "opensource": 2,
+        "tools": 0,
+        "papers": 7,
+        "opensource": 4,
         "tips": 3
       }
     },

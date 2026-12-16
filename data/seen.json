@@ -1359,6 +1359,76 @@
       "url": "https://huggingface.co/papers/2612.20086",
       "titleNorm": "highschoolbench is your multimodal llm smarter than a high schooler",
       "seenAt": "2026-12-15T18:28:22.820Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21257",
+      "titleNorm": "innovatorvl v2 a multimodal large language model for scientific discovery and industry",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.11004",
+      "titleNorm": "av duplexbench benchmarking interaction dynamics in full duplex audio visual dialogue",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.20844",
+      "titleNorm": "delta softmax attention unbounded recall with key selective erasure and constant memory scaling",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.10446",
+      "titleNorm": "coarse to sparse diffusion for efficient image and video generation",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.24835",
+      "titleNorm": "anneal hand pose camera trajectory and action language from a single world model for egocentric video",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.24831v1",
+      "titleNorm": "forgetting is affordable when information is recoverable unbounded context hybrid llms with o 1 gpu memory",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.22806",
+      "titleNorm": "operator language model a world model of pdes with the precision of numerical solvers",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://github.com/saadkamal/opensky",
+      "titleNorm": "saadkamal opensky 1076",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "titleNorm": "eschatialabs localdive 216",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://github.com/clipy-recorder/video-to-markdown",
+      "titleNorm": "clipy recorder video to markdown 455",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://github.com/HansenChow/SafeLens",
+      "titleNorm": "hansenchow safelens 53",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "titleNorm": "using fly sprites as a sandboxed code execution environment for datasette agent advent day 15",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://dev.to/sparkpix-ai/building-an-ai-anime-pipeline-nextjs-saas-with-kling-45-api-two-stage-drafttaskid-billing-2kb",
+      "titleNorm": "building an ai anime pipeline next js saas with kling 4 5 api two stage draft task id billing 64 cogs claude mcp",
+      "seenAt": "2026-12-16T04:15:29.991Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "titleNorm": "datasette agent sandbox sprites 0 1a0",
+      "seenAt": "2026-12-16T04:15:29.991Z"
     }
   ]
 }
