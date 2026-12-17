@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-16T19:23:56.993Z",
+  "updatedAt": "2026-12-17T04:43:49.493Z",
   "editions": [
     {
       "id": "2026-12-17-am",
       "date": "2026-12-17",
       "slot": "am",
       "slotLabel": "早报",
-      "generatedAt": "2026-12-16T19:23:56.993Z",
-      "leadSummary": "本期共收录 18 条精选 AI 资讯，包含 0 条潜在羊毛/福利线索与 10 篇大模型/计算机视觉前沿论文（规则精选模式）。",
-      "itemCount": 18,
+      "generatedAt": "2026-12-17T04:43:49.493Z",
+      "leadSummary": "汇聚最新 AI 工具发布、前沿计算机视觉与大语言模型顶级论文、开源项目及高效开发实战技巧，助您紧跟人工智能技术发展最前沿。",
+      "itemCount": 16,
       "hotDealCount": 0,
       "byCategory": {
         "deals": 0,
-        "tools": 5,
-        "papers": 10,
-        "opensource": 0,
-        "tips": 3
+        "tools": 4,
+        "papers": 8,
+        "opensource": 2,
+        "tips": 2
       }
     },
     {
