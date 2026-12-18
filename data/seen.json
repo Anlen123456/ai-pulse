@@ -1864,6 +1864,96 @@
       "url": "https://dev.to/phat1911/a-spend-guard-for-prepaid-ai-capacity-what-i-built-with-the-coingecko-api-and-solana-and-what-it-3d62",
       "titleNorm": "a spend guard for prepaid ai capacity what i built with the coingecko api and solana and what it taught me",
       "seenAt": "2026-12-18T03:59:28.131Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/heedeo",
+      "titleNorm": "heedeo",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "titleNorm": "adding segmentation and text free pointing to vllm for molmo 3",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "titleNorm": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/infinomni",
+      "titleNorm": "infinomni",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/ichi-go",
+      "titleNorm": "ichi go",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "titleNorm": "arabic asr with nvidia nemotron 3 5 transcribe why the prompt language matters",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.23279",
+      "titleNorm": "aasist4 a large scale study of speech deepfake detection across foundation models data and benchmarks",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28817",
+      "titleNorm": "arc agi 3d benchmarking task execution from abstract goals in simulated 3d environments",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.21677",
+      "titleNorm": "actalign action aware representation alignment for generalizable vision language action models",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29449",
+      "titleNorm": "amomo the future as a query for world motion models",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29327",
+      "titleNorm": "expert reviewed benchmark and domain specialized llm for subsurface well log interpretation",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://github.com/web-casa/divemakeup",
+      "titleNorm": "web casa divemakeup 560",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://github.com/xuliang2024/lowb",
+      "titleNorm": "xuliang2024 lowb 513",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://github.com/kaminskilawrence42/world-machine-2024-pro",
+      "titleNorm": "kaminskilawrence42 world machine 2024 pro 216",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://dev.to/guahos/openai-gave-me-intellectual-freedom-its-new-usage-policy-is-taking-it-away-1l6h",
+      "titleNorm": "openai gave me intellectual freedom its new usage policy is taking it away",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://dev.to/shovelssignals/openai-charges-100month-for-skydive-and-wont-sell-it-in-europe-of-course-github-cloned-it-19i2",
+      "titleNorm": "openai charges 100 month for skydive and won t sell it in europe of course github cloned it",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://dev.to/joemarsh1305150/i-open-sourced-5-silent-bugs-that-pass-unit-tests-and-break-live-trading-bots-zero-dependency-20k1",
+      "titleNorm": "i open sourced 5 silent bugs that pass unit tests and break live trading bots zero dependency python benchmark",
+      "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28870",
+      "titleNorm": "phystate from rgb to physics grounded 4d latent world models",
+      "seenAt": "2026-12-18T15:43:51.347Z"
     }
   ]
 }
