@@ -1954,6 +1954,96 @@
       "url": "https://huggingface.co/papers/2612.28870",
       "titleNorm": "phystate from rgb to physics grounded 4d latent world models",
       "seenAt": "2026-12-18T15:43:51.347Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "titleNorm": "google s 2026 year in review research breakthroughs for the agentic era",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/purrsuit-2",
+      "titleNorm": "purrsuit",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "titleNorm": "staying in the loop measuring human oversight of agent mediated ai research",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two",
+      "titleNorm": "what was alphafold",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "titleNorm": "expanding our safeguards on ai research",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.25628",
+      "titleNorm": "feal the first exam for agentic laboratories",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29445",
+      "titleNorm": "octophys orthogonal disentanglement of concurrent events for physically plausible video generation",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29393",
+      "titleNorm": "benchmarking embodied fluid intelligence",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28290",
+      "titleNorm": "training at the capability frontier self improving search agents via policy guided task synthesis",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29437",
+      "titleNorm": "joint discrete diffusion",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://github.com/DanielOu1208/stardive",
+      "titleNorm": "danielou1208 stardive 434",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "titleNorm": "thinkoffapp tensorfold iphone 432",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://github.com/clipy-recorder/claude-watch-video",
+      "titleNorm": "clipy recorder claude watch video 477",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://dev.to/yuu1ch13/phollama-v0100-vs-strata-v0234-local-moe-benchmarks-on-apple-m1-pro-32-gb-1i2j",
+      "titleNorm": "phollama v0 10 0 vs strata v0 2 34 local moe benchmarks on apple m1 pro 32 gb",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "titleNorm": "search open data portals and import data into datasette datasette advent day 18",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "titleNorm": "datasette import from url 0 1a1",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28814",
+      "titleNorm": "faithprofile bench benchmarking faithfulness in llm generated natural language user profiles for recommendation",
+      "seenAt": "2026-12-19T03:58:22.654Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.28528",
+      "titleNorm": "a 2 jepa from continuation to consequences learning action dynamics in jepa world models",
+      "seenAt": "2026-12-19T03:58:22.654Z"
     }
   ]
 }
