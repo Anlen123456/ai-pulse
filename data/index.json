@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-19T14:56:23.596Z",
+  "updatedAt": "2026-12-20T03:44:25.849Z",
   "editions": [
+    {
+      "id": "2026-12-20-am",
+      "date": "2026-12-20",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-20T03:44:25.849Z",
+      "leadSummary": "精选全球 AI 与计算机视觉前沿动态，涵盖 OpenAI 全双工实时多模态重磅更新、多款顶会学术论文创新、开源 AI 代理与多平台实用开发技巧，助你紧跟大模型时代技术演进。",
+      "itemCount": 14,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 3,
+        "papers": 4,
+        "opensource": 2,
+        "tips": 5
+      }
+    },
     {
       "id": "2026-12-19-pm",
       "date": "2026-12-19",
