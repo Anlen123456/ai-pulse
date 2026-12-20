@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-20T03:44:25.849Z",
+  "updatedAt": "2026-12-20T15:10:52.210Z",
   "editions": [
+    {
+      "id": "2026-12-20-pm",
+      "date": "2026-12-20",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-20T15:10:52.210Z",
+      "leadSummary": "本期精选了多款备受瞩目的 AI 独立工具、前沿多模态与推理论文，以及高效开发与工作流实用技巧，助你掌握最新 AI 动态。",
+      "itemCount": 18,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 7,
+        "papers": 5,
+        "opensource": 0,
+        "tips": 5
+      }
+    },
     {
       "id": "2026-12-20-am",
       "date": "2026-12-20",
