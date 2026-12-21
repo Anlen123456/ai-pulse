@@ -2359,6 +2359,91 @@
       "url": "https://dev.to/daimones/twelve-hours-to-a-playbook-a-federal-undercover-audit-broke-all-four-frontier-guardrails-f61",
       "titleNorm": "twelve hours to a playbook a federal undercover audit broke all four frontier guardrails",
       "seenAt": "2026-12-21T04:02:16.348Z"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "titleNorm": "introducing openai voyager",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "titleNorm": "up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "titleNorm": "gpt ada helps physicists make progress on decades old problems",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/pitch",
+      "titleNorm": "pitch mcp",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.19990",
+      "titleNorm": "can video generation models really learn to reason",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.25872",
+      "titleNorm": "can weight space programming replace grpo for llm post training",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.30946",
+      "titleNorm": "cotwatch activation oracles as chain of thought monitors",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.08468",
+      "titleNorm": "privacy preserving video understanding with small vision language models",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.29558",
+      "titleNorm": "actionmeshv2 self supervised 3d shape factorization for long 4d generation",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13841",
+      "titleNorm": "cloning atari worlds learning games in the weights",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.30467",
+      "titleNorm": "weight averaging silently drops exclusive knowledge retention and allocation in language model merging",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.04365",
+      "titleNorm": "spinning straw into gold small amounts of synthetic derivations improve reasoning in instruction tuned models",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.30317",
+      "titleNorm": "accounting for seed noise in language model pretraining from checkpoint spread to proxy recipe rankings",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31221",
+      "titleNorm": "jina embeddings v5 1 omni improving embeddings across tasks and modalities",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31328",
+      "titleNorm": "solo self supervised on policy rl from offline agent interactions",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.30465",
+      "titleNorm": "learning spatial pyramid visual representations for autoregressive image generation",
+      "seenAt": "2026-12-21T18:48:46.271Z"
+    },
+    {
+      "url": "https://dev.to/dhmlzrytunps/how-i-stopped-syncing-claudemd-agentsmd-and-cursorrules-manually-3ek9",
+      "titleNorm": "how i stopped syncing claude md agents md and cursorrules manually",
+      "seenAt": "2026-12-21T18:48:46.271Z"
     }
   ]
 }
