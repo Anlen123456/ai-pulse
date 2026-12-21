@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-20T15:10:52.210Z",
+  "updatedAt": "2026-12-21T04:02:16.341Z",
   "editions": [
+    {
+      "id": "2026-12-21-am",
+      "date": "2026-12-21",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-21T04:02:16.341Z",
+      "leadSummary": "本期精选 AI 与计算机视觉前沿论文、开源项目与实用技巧，涵盖终端 Agent 评估、大模型安全审计及 API 中转生态监测，助力开发者高效追踪技术前沿。",
+      "itemCount": 14,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 2,
+        "papers": 7,
+        "opensource": 4,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-20-pm",
       "date": "2026-12-20",
