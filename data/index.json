@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-21T18:48:46.264Z",
+  "updatedAt": "2026-12-22T05:38:54.948Z",
   "editions": [
+    {
+      "id": "2026-12-22-pm",
+      "date": "2026-12-22",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-22T05:38:54.948Z",
+      "leadSummary": "本期 AI 技术情报聚焦前沿论文、开源项目与热门工具更新，涵盖 Claude 最新模型发布、视觉世界模型、代码安全基准测试及高效开发工作流等高价值资讯。",
+      "itemCount": 18,
+      "hotDealCount": 2,
+      "byCategory": {
+        "deals": 2,
+        "tools": 2,
+        "papers": 10,
+        "opensource": 1,
+        "tips": 3
+      }
+    },
     {
       "id": "2026-12-22-am",
       "date": "2026-12-22",
