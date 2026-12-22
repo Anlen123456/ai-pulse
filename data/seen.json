@@ -2534,6 +2534,76 @@
       "url": "https://arxiv.org/abs/2612.33114v1",
       "titleNorm": "awsam one shot vocabulary free segmentation of anything with sam 3",
       "seenAt": "2026-12-22T05:38:54.956Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/claude",
+      "titleNorm": "claude opus 5 6",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://github.com/qybaihe/skyphone",
+      "titleNorm": "qybaihe skyphone 742",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://github.com/biomklfasery/decepticon",
+      "titleNorm": "biomklfasery decepticon 394",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "titleNorm": "51bodila jailbreak ai 367",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31362",
+      "titleNorm": "spatial intelligence foundations architectures methodologies applications and challenges",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.35477",
+      "titleNorm": "syncstream implicit two view video streaming",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.34622",
+      "titleNorm": "hy world 3 towards high resolution large scale and editable 3d worlds generation",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.31817",
+      "titleNorm": "from weight space surgery to contrastive filtering post hoc repair of lora fine tuning drift",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.32383",
+      "titleNorm": "liveact a lightweight agentic full duplex speech to speech framework",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.34078",
+      "titleNorm": "dragav motion controllable joint audio video generation",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.30011",
+      "titleNorm": "flash4dgs fast and compact 4d gaussian splatting for dynamic scene rendering",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://dev.to/theagentplane/the-priciest-message-youll-send-today-ok-next-2g0h",
+      "titleNorm": "the priciest message you ll send today ok next",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://dev.to/ammyskamble/how-to-write-reusable-ai-prompts-instead-of-starting-from-scratch-4n44",
+      "titleNorm": "how to write reusable ai prompts instead of starting from scratch",
+      "seenAt": "2026-12-22T16:37:35.041Z"
+    },
+    {
+      "url": "https://dev.to/martiaes/what-exactly-did-your-agent-do-self-hosted-observability-with-opentelemetry-pii-masking-and-rbac-4cl3",
+      "titleNorm": "what exactly did your agent do self hosted observability with opentelemetry pii masking and rbac",
+      "seenAt": "2026-12-22T16:37:35.041Z"
     }
   ]
 }
