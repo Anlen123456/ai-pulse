@@ -2684,6 +2684,96 @@
       "url": "https://huggingface.co/papers/2612.36998",
       "titleNorm": "looping can improve llm self assessment",
       "seenAt": "2026-12-23T04:52:33.629Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/bob-6",
+      "titleNorm": "bob",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/playyy",
+      "titleNorm": "playyy",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "titleNorm": "statefold",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/snugward",
+      "titleNorm": "snugward",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/pubbles",
+      "titleNorm": "pubbles",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.36271",
+      "titleNorm": "rwr reconstructing high resolution features without reconstruction loss",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37516",
+      "titleNorm": "rua arena benchmarking recursive self improvement for robot use agents",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37697",
+      "titleNorm": "voxwm a self evolving voxel world model",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37522",
+      "titleNorm": "whole body coordination in mobile manipulation when how and to what end",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37715",
+      "titleNorm": "camsistency consistent multi trajectory video re rendering via training free attention routing",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "titleNorm": "thom heinrich piratecontextprotocol 429",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+      "titleNorm": "zhu j faceonlive chotu tts 406",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://dev.to/reggiebro/hermes-x402-is-on-pypi-44-pay-per-call-tools-for-your-python-agent-13id",
+      "titleNorm": "hermes x402 is on pypi 44 pay per call tools for your python agent",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://dev.to/theaicommit/how-flashattention-speeds-up-llm-attention-by-working-in-tiles-13cj",
+      "titleNorm": "how flashattention speeds up llm attention by working in tiles",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "titleNorm": "quoting boris cherny",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.36561",
+      "titleNorm": "medtrace step verifiable data and reinforcement learning for medical image reasoning",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.25545",
+      "titleNorm": "count the books not the words scaling laws for neural pde surrogates in physics",
+      "seenAt": "2026-12-23T16:27:51.912Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.37736",
+      "titleNorm": "close encounters decentralized multi agent policy learning for contact rich embodied interaction",
+      "seenAt": "2026-12-23T16:27:51.912Z"
     }
   ]
 }
