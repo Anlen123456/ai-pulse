@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T16:37:35.034Z",
+  "updatedAt": "2026-12-23T04:52:33.621Z",
   "editions": [
     {
       "id": "2026-12-23-am",
       "date": "2026-12-23",
       "slot": "am",
       "slotLabel": "早报",
-      "generatedAt": "2026-12-22T16:37:35.034Z",
-      "leadSummary": "本期精选 AI 前沿动态：涵盖 Anthropic 最新代码模型更新、多款热门开源代理与工具、以及空间智能与多模态生成领域的突破性学术论文，助您紧跟技术潮流。",
-      "itemCount": 14,
-      "hotDealCount": 0,
+      "generatedAt": "2026-12-23T04:52:33.621Z",
+      "leadSummary": "本期前沿追踪涵盖 GPT-6.3 Astra 进军金融领域、GPU 内部 Agent 操作系统 GCPU、MiniSkydive 实时全双工交互智能体，以及 GPU 算力自动省钱工具与多模态网关实战。",
+      "itemCount": 16,
+      "hotDealCount": 1,
       "byCategory": {
-        "deals": 0,
+        "deals": 1,
         "tools": 1,
         "papers": 7,
-        "opensource": 3,
-        "tips": 3
+        "opensource": 5,
+        "tips": 2
       }
     },
     {
