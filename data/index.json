@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T04:57:07.443Z",
+  "updatedAt": "2026-12-24T16:18:35.520Z",
   "editions": [
+    {
+      "id": "2026-12-25-am",
+      "date": "2026-12-25",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-24T16:18:35.520Z",
+      "leadSummary": "本期精选 AI 前沿论文、开源项目与实战技巧，涵盖网站重构基准、多模态持续学习、全功能验证码求解器及大模型微调优化方案，助力开发者高效掌握最新技术动态。",
+      "itemCount": 18,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 2,
+        "papers": 12,
+        "opensource": 2,
+        "tips": 2
+      }
+    },
     {
       "id": "2026-12-24-am",
       "date": "2026-12-24",
