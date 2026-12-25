@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-24T16:18:35.520Z",
+  "updatedAt": "2026-12-25T04:44:07.538Z",
   "editions": [
     {
       "id": "2026-12-25-am",
       "date": "2026-12-25",
       "slot": "am",
       "slotLabel": "早报",
-      "generatedAt": "2026-12-24T16:18:35.520Z",
-      "leadSummary": "本期精选 AI 前沿论文、开源项目与实战技巧，涵盖网站重构基准、多模态持续学习、全功能验证码求解器及大模型微调优化方案，助力开发者高效掌握最新技术动态。",
+      "generatedAt": "2026-12-25T04:44:07.538Z",
+      "leadSummary": "精选全球 AI 与计算机视觉前沿动态，涵盖大模型最新论文突破、高热度开源项目、中文语音控制桌面智能体及实战开发经验。",
       "itemCount": 18,
       "hotDealCount": 0,
       "byCategory": {
         "deals": 0,
         "tools": 2,
         "papers": 12,
-        "opensource": 2,
-        "tips": 2
+        "opensource": 3,
+        "tips": 1
       }
     },
     {
