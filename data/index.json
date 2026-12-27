@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T04:28:30.450Z",
+  "updatedAt": "2026-12-27T15:59:28.078Z",
   "editions": [
+    {
+      "id": "2026-12-27-pm",
+      "date": "2026-12-27",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-27T15:59:28.078Z",
+      "leadSummary": "本期精选覆盖了大模型前沿论文、高效工具、开源项目及热门 AI 挑战赛福利，为开发者带来最新的技术风向与实战灵感。",
+      "itemCount": 14,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 5,
+        "papers": 6,
+        "opensource": 2,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-27-am",
       "date": "2026-12-27",
