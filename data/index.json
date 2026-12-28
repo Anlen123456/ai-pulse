@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T15:59:28.078Z",
+  "updatedAt": "2026-12-28T04:52:34.424Z",
   "editions": [
+    {
+      "id": "2026-12-28-am",
+      "date": "2026-12-28",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-28T04:52:34.424Z",
+      "leadSummary": "本期精选 AI 前沿技术动态，涵盖大模型训练优化、具身智能体多任务评测、开源音乐音频工具、Agent 成本优化与安全加固等硬核干货，助你把握最新技术风向。",
+      "itemCount": 14,
+      "hotDealCount": 0,
+      "byCategory": {
+        "deals": 0,
+        "tools": 3,
+        "papers": 6,
+        "opensource": 2,
+        "tips": 3
+      }
+    },
     {
       "id": "2026-12-27-pm",
       "date": "2026-12-27",
