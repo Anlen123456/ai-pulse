@@ -3829,6 +3829,96 @@
       "url": "https://simonwillison.net/2026/Dec/30/jarvis",
       "titleNorm": "jarvis",
       "seenAt": "2026-12-30T05:01:01.434Z"
+    },
+    {
+      "url": "https://dev.to/mrchen1225/cached-input-pricing-read-the-token-breakdown-not-just-the-bill-44k1",
+      "titleNorm": "cached input pricing read the token breakdown not just the bill",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/dingbat",
+      "titleNorm": "dingbat",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "titleNorm": "bloodmotion",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "titleNorm": "left on readme",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "titleNorm": "tesser",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/yapshelf",
+      "titleNorm": "yapshelf",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.43893",
+      "titleNorm": "hyperclova x omni orchestrating helpful and reliable agents for real world services",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.41409",
+      "titleNorm": "dacapo unified real time character replacement for minute scale videos",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46990",
+      "titleNorm": "hidden in the picture can agents secretly communicate through images",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46239",
+      "titleNorm": "cast locality aware co location for efficient multi agent llm serving",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46915",
+      "titleNorm": "think long read once reasoning models still pay for the size of their input",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.45578",
+      "titleNorm": "mapnavbench diagnosing navigation with vision language models under map to world gaps",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "titleNorm": "wellmade play deepseek jailbreak proxy 491",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://github.com/Krishnaaslan/image-line-fruity-granulizer",
+      "titleNorm": "krishnaaslan image line fruity granulizer 568",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.43639",
+      "titleNorm": "pointmapvla scaling robot learning with robot centric pointmaps",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.39754",
+      "titleNorm": "helpful to the user harmless to others a live service benchmark for helpful and harmless web agents when the two conflict",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.42257",
+      "titleNorm": "slalom streaming localization and long term object mapping from video",
+      "seenAt": "2026-12-30T20:59:31.827Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47136v1",
+      "titleNorm": "grounding video understanding in 4d motion evidence",
+      "seenAt": "2026-12-30T20:59:31.827Z"
     }
   ]
 }

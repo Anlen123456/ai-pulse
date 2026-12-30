@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-30T05:01:01.428Z",
+  "updatedAt": "2026-12-30T20:59:31.816Z",
   "editions": [
+    {
+      "id": "2026-12-31-am",
+      "date": "2026-12-31",
+      "slot": "am",
+      "slotLabel": "早报",
+      "generatedAt": "2026-12-30T20:59:31.816Z",
+      "leadSummary": "本期精选了多项前沿 AI 论文、开源项目与开发工具更新，涵盖多模态智能体、大模型缓存计费优化及视觉动态推理等热门技术方向，助开发者紧跟技术最前沿。",
+      "itemCount": 18,
+      "hotDealCount": 1,
+      "byCategory": {
+        "deals": 1,
+        "tools": 4,
+        "papers": 10,
+        "opensource": 3,
+        "tips": 0
+      }
+    },
     {
       "id": "2026-12-30-pm",
       "date": "2026-12-30",
