@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-29T17:06:54.877Z",
+  "updatedAt": "2026-12-30T05:01:01.428Z",
   "editions": [
+    {
+      "id": "2026-12-30-pm",
+      "date": "2026-12-30",
+      "slot": "pm",
+      "slotLabel": "晚报",
+      "generatedAt": "2026-12-30T05:01:01.428Z",
+      "leadSummary": "本期涵盖多项 AI 前沿突破与实战工具：包括 Agent 权重直接修改、长视频 3D 人体重建等最新论文，开源离线语音识别与单图 3D 头像生成工具，以及高效代码异步执行与语音控 3D 打印实战技巧。",
+      "itemCount": 15,
+      "hotDealCount": 2,
+      "byCategory": {
+        "deals": 2,
+        "tools": 2,
+        "papers": 6,
+        "opensource": 4,
+        "tips": 1
+      }
+    },
     {
       "id": "2026-12-30-am",
       "date": "2026-12-30",
