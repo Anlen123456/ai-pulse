@@ -4009,6 +4009,91 @@
       "url": "https://dev.to/pmmansudo/i-built-confirmcall-ai-phone-appointment-reminders-with-google-calendar-2977",
       "titleNorm": "i built confirmcall ai phone appointment reminders with google calendar",
       "seenAt": "2026-12-31T05:07:28.496Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "titleNorm": "firecrawl people search",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/unsloth",
+      "titleNorm": "unsloth creative studio",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/0security",
+      "titleNorm": "0security",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://www.producthunt.com/products/meta",
+      "titleNorm": "stem fission by meta",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46057",
+      "titleNorm": "from pixels to sounds towards native omni modal understanding",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.47778",
+      "titleNorm": "encore training free few step diffusion sampling with terminal moment correction",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.47762",
+      "titleNorm": "dofiavatar towards cost efficient and deployable real time avatar generation",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.39124",
+      "titleNorm": "the data foundations of multimodal intelligence part 1 constructing text and visual data for pretraining and mid training",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.44304",
+      "titleNorm": "paidex dense interaction caption is all you need",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49114v1",
+      "titleNorm": "qmimic simple and fast humanoid motion tracking with model free off policy reinforcement learning",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46643",
+      "titleNorm": "vividworld agentic generation of explorable and dynamic 3d worlds",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://dev.to/carlos_eduardoagentgate_/preventing-rogue-agent-actions-lessons-from-my-agent-scored-all-10-jobs-then-submit-ja7",
+      "titleNorm": "preventing rogue agent actions lessons from my agent scored all 10 jobs then submit",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.49053",
+      "titleNorm": "image generation is not pixel reconstruction",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49100v1",
+      "titleNorm": "restorejev learning agentic image restoration with system one decisions",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49068v1",
+      "titleNorm": "cd spec lossless cross block self speculative decoding for continuous diffusion language models",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.02440",
+      "titleNorm": "harvesting swe benchmarks from wild vibe coding sessions",
+      "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.46094",
+      "titleNorm": "weight space programming as compilation",
+      "seenAt": "2026-12-31T17:05:08.532Z"
     }
   ]
 }
