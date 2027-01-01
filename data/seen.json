@@ -4094,6 +4094,76 @@
       "url": "https://huggingface.co/papers/2612.46094",
       "titleNorm": "weight space programming as compilation",
       "seenAt": "2026-12-31T17:05:08.532Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.48191",
+      "titleNorm": "force guided flow matching unlocks transition state kinetics for heterogeneous catalyst discovery",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "titleNorm": "lafree world model label free pretraining for action conditioned jepa world models",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.44359",
+      "titleNorm": "webprogrambench can coding agents reconstruct live applications from scratch via black box interaction",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50862v1",
+      "titleNorm": "splice vision language models share perception not reasoning",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.49296",
+      "titleNorm": "dropout forcing unbiased historical regularization for minute scale video generation",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.47935",
+      "titleNorm": "reflex rua fast and cost effective robot use agents via co evolved wrappers and mixture of policies",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.48314",
+      "titleNorm": "compiling omni modality via unified programmatic representation",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51130v1",
+      "titleNorm": "sapience a hybrid architecture for long context reasoning and continual learning",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://github.com/lusor-ai/phone-cli",
+      "titleNorm": "lusor ai phone cli 556",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://github.com/sunmodza/picgrep",
+      "titleNorm": "sunmodza picgrep 325",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://github.com/fuzionix/muse-os",
+      "titleNorm": "fuzionix muse os 470",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://dev.to/cypher256/a-study-found-codex-made-claudes-code-worse-i-still-have-it-review-mine-1b2i",
+      "titleNorm": "a study found codex made claude s code worse i still have it review mine",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "titleNorm": "understanding state tracking in multimodal llms a study of final state sufficiency in graph reasoning",
+      "seenAt": "2027-01-01T05:28:40.600Z"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51114v1",
+      "titleNorm": "modeling longitudinal patient states with an ehr world model",
+      "seenAt": "2027-01-01T05:28:40.600Z"
     }
   ]
 }
