@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T17:15:03.222Z",
+  "updatedAt": "2027-01-02T04:55:16.700Z",
   "editions": [
     {
       "id": "2027-01-02-am",
       "date": "2027-01-02",
       "slot": "am",
       "slotLabel": "早报",
-      "generatedAt": "2027-01-01T17:15:03.222Z",
-      "leadSummary": "本期共收录 18 条精选 AI 资讯，包含 1 条潜在羊毛/福利线索与 7 篇大模型/计算机视觉前沿论文（规则精选模式）。",
+      "generatedAt": "2027-01-02T04:55:16.700Z",
+      "leadSummary": "精选近期 AI 与计算机视觉前沿动态，涵盖大模型架构创新、GitHub 热门开源工具、智能体效率提升以及多云同步与开发实战技巧，助力开发者高效掌握行业风向。",
       "itemCount": 18,
-      "hotDealCount": 1,
+      "hotDealCount": 0,
       "byCategory": {
-        "deals": 1,
+        "deals": 0,
         "tools": 5,
-        "papers": 7,
-        "opensource": 2,
-        "tips": 3
+        "papers": 10,
+        "opensource": 1,
+        "tips": 2
       }
     },
     {
